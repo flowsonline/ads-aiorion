@@ -1,0 +1,1 @@
+# Orion — Social Media AI Studio (v1.4)\n- Adds type: module to silence ESM→CJS warning.\n- New /api/health, /api/version.\n- Robust JSON + fallbacks.
